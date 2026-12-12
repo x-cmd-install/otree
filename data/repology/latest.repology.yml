@@ -50,6 +50,32 @@
     - huajingyun@loongson.cn
   licenses:
     - MIT
+- repo: alpine_3_25
+  subrepo: community
+  srcname: otree
+  binname: otree
+  visiblename: otree
+  version: 0.7.1
+  origversion: 0.7.1-r1
+  status: newest
+  summary: View JSON/YAML/TOML objects in a TUI tree widget
+  maintainers:
+    - huajingyun@loongson.cn
+  licenses:
+    - MIT
+- repo: alpine_3_25
+  subrepo: community
+  srcname: otree
+  binname: otree-doc
+  visiblename: otree-doc
+  version: 0.7.1
+  origversion: 0.7.1-r1
+  status: newest
+  summary: View JSON/YAML/TOML objects in a TUI tree widget (documentation)
+  maintainers:
+    - huajingyun@loongson.cn
+  licenses:
+    - MIT
 - repo: alpine_edge
   subrepo: community
   srcname: otree
@@ -188,6 +214,18 @@
   version: 0.6.5
   origversion: null
   status: outdated
+  summary: Command line tool to view objects (JSON/YAML/TOML/XML) in TUI tree widget
+  maintainers:
+    - anas.elgarhy.dev@gmail.com
+    - cinereal@riseup.net
+  licenses:
+    - MIT
+- repo: nix_stable_26_11
+  srcname: otree
+  visiblename: otree
+  version: 0.7.1
+  origversion: null
+  status: newest
   summary: Command line tool to view objects (JSON/YAML/TOML/XML) in TUI tree widget
   maintainers:
     - anas.elgarhy.dev@gmail.com
