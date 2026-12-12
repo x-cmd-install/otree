@@ -47,12 +47,12 @@ Total: **7,310** lines of code across **88** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-10 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-11 | 0 | 0 | 1 | 0 | 0 | 0 |
-| 90d | 2026-09-11 | 0 | 0 | 1 | 0 | 0 | 0 |
-| last180d | 2026-06-13 | 2 | 5 | 1 | 0 | 0 | 11 |
-| 360d | 2025-12-15 | 4 | 12 | 1 | 3 | 0 | 21 |
-| last720d | 2024-12-20 | 14 | 37 | 1 | 12 | 2 | 68 |
+| 30d | 2026-11-12 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-13 | 0 | 0 | 1 | 0 | 0 | 0 |
+| 90d | 2026-09-13 | 0 | 0 | 1 | 0 | 0 | 0 |
+| last180d | 2026-06-15 | 2 | 5 | 1 | 0 | 0 | 11 |
+| 360d | 2025-12-17 | 4 | 12 | 1 | 3 | 0 | 21 |
+| last720d | 2024-12-22 | 14 | 37 | 1 | 12 | 2 | 68 |
 
 ## Release assets
 
@@ -63,6 +63,16 @@ Total: **7,310** lines of code across **88** files in the top 5 languages.
 | [otree-x86_64-pc-windows-msvc.zip](https://github.com/fioncat/otree/releases/download/v0.7.1/otree-x86_64-pc-windows-msvc.zip) | 2.2 MiB | `native/win/x64` |
 | [otree-x86_64-unknown-linux-musl.tar.gz](https://github.com/fioncat/otree/releases/download/v0.7.1/otree-x86_64-unknown-linux-musl.tar.gz) | 2.4 MiB | `native/linux/x64/musl` |
 
+## Distribution status
+
+Reported by **20** distros on [repology.org](https://repology.org/project/otree). **12** are ✅ on the latest upstream release, **7** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Homebrew | `0.7.1` | ✅ latest |
+| Nix unstable | `0.7.1` | ✅ latest |
+| Alpine edge | `0.7.1` | ✅ latest |
+
 ## Improve this data
 
 Install metadata for otree lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `otree` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -72,4 +82,4 @@ Install metadata for otree lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261210.yml` · 2026-12-10T16:25:12Z._
+_Snapshot: `data/card/261212.yml` · 2026-12-12T16:06:01Z._
