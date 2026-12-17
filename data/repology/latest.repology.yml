@@ -1,3 +1,41 @@
+- repo: homebrew
+  srcname: otree
+  visiblename: otree
+  version: 0.7.1
+  origversion: null
+  status: newest
+  summary: Command-line tool to view objects (JSON/YAML/TOML) in TUI tree widget
+- repo: homebrew
+  srcname: otree
+  visiblename: otree
+  version: HEAD
+  origversion: null
+  status: rolling
+  summary: Command-line tool to view objects (JSON/YAML/TOML) in TUI tree widget
+- repo: aur
+  srcname: otree
+  binname: otree
+  visiblename: otree
+  version: 0.7.1
+  origversion: 0.7.1-1
+  status: newest
+  summary: Object Tree TUI Viewer
+  maintainers:
+    - orhun@aur
+  licenses:
+    - MIT
+- repo: freebsd
+  srcname: textproc/otree
+  binname: otree
+  visiblename: textproc/otree
+  version: 0.7.1
+  origversion: 0.7.1_4
+  status: newest
+  summary: Command line tool to view objects (JSON/YAML/TOML) in TUI tree widget
+  maintainers:
+    - olgeni@freebsd.org
+  categories:
+    - textproc
 - repo: alpine_3_23
   subrepo: community
   srcname: otree
@@ -133,18 +171,6 @@
   categories:
     - Terminals
 - repo: aur
-  srcname: otree
-  binname: otree
-  visiblename: otree
-  version: 0.7.1
-  origversion: 0.7.1-1
-  status: newest
-  summary: Object Tree TUI Viewer
-  maintainers:
-    - orhun@aur
-  licenses:
-    - MIT
-- repo: aur
   srcname: otree-bin
   binname: otree-bin
   visiblename: otree-bin
@@ -156,32 +182,6 @@
     - dominiquini@aur
   licenses:
     - MIT
-- repo: freebsd
-  srcname: textproc/otree
-  binname: otree
-  visiblename: textproc/otree
-  version: 0.7.1
-  origversion: 0.7.1_3
-  status: newest
-  summary: Command line tool to view objects (JSON/YAML/TOML) in TUI tree widget
-  maintainers:
-    - olgeni@freebsd.org
-  categories:
-    - textproc
-- repo: homebrew
-  srcname: otree
-  visiblename: otree
-  version: 0.7.1
-  origversion: null
-  status: newest
-  summary: Command-line tool to view objects (JSON/YAML/TOML) in TUI tree widget
-- repo: homebrew
-  srcname: otree
-  visiblename: otree
-  version: HEAD
-  origversion: null
-  status: rolling
-  summary: Command-line tool to view objects (JSON/YAML/TOML) in TUI tree widget
 - repo: macports
   srcname: textproc/otree
   binname: otree
