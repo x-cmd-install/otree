@@ -37,22 +37,22 @@ Total: **7,310** lines of code across **88** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 527 · **Forks**: 18 · **Open issues**: 19 · **Contributors**: 11
+- **Stars**: 527 · **Forks**: 18 · **Open issues**: 20 · **Contributors**: 11
 
 ## Totals (cumulative)
 
-- **Releases**: 17 · **Merged PRs**: 70 · **Open PRs**: 1 · **Closed issues**: 17 · **Open issues**: 2 · **Commits**: 117
+- **Releases**: 17 · **Merged PRs**: 70 · **Open PRs**: 1 · **Closed issues**: 17 · **Open issues**: 3 · **Commits**: 117
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-25 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-26 | 0 | 0 | 1 | 0 | 0 | 0 |
-| 90d | 2026-09-26 | 0 | 0 | 1 | 0 | 0 | 0 |
-| last180d | 2026-06-28 | 2 | 4 | 1 | 0 | 0 | 11 |
-| 360d | 2025-12-30 | 4 | 11 | 1 | 3 | 0 | 19 |
-| last720d | 2025-01-04 | 14 | 37 | 1 | 12 | 2 | 68 |
+| 30d | 2026-11-26 | 0 | 0 | 0 | 0 | 1 | 0 |
+| last60d | 2026-10-27 | 0 | 0 | 1 | 0 | 1 | 0 |
+| 90d | 2026-09-27 | 0 | 0 | 1 | 0 | 1 | 0 |
+| last180d | 2026-06-29 | 2 | 4 | 1 | 0 | 1 | 11 |
+| 360d | 2025-12-31 | 4 | 11 | 1 | 3 | 1 | 19 |
+| last720d | 2025-01-05 | 14 | 37 | 1 | 12 | 3 | 68 |
 
 ## Release assets
 
@@ -72,4 +72,4 @@ Install metadata for otree lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261225.yml` · 2026-12-25T06:40:40Z._
+_Snapshot: `data/card/261226.yml` · 2026-12-26T06:24:16Z._
